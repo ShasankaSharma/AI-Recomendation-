@@ -1,0 +1,14 @@
+{"event_type": "guardrail_decision", "timestamp": "2026-05-07T10:27:58.618973", "recognition_id": "rec_5", "flag_type": "pii", "severity": "low", "action_taken": "redact", "redaction_applied": true}
+{"event_type": "guardrail_decision", "timestamp": "2026-05-07T10:27:58.619249", "recognition_id": "rec_5", "flag_type": "health", "severity": "medium", "action_taken": "redact", "redaction_applied": true}
+{"event_type": "theme_extraction", "timestamp": "2026-05-07T10:27:59.559772", "recognition_id": "rec_1", "theme_count": 0, "themes": [], "model_version": "claude-3-5-sonnet"}
+{"event_type": "theme_extraction", "timestamp": "2026-05-07T10:28:00.017137", "recognition_id": "rec_2", "theme_count": 0, "themes": [], "model_version": "claude-3-5-sonnet"}
+{"event_type": "theme_extraction", "timestamp": "2026-05-07T10:28:00.374967", "recognition_id": "rec_3", "theme_count": 0, "themes": [], "model_version": "claude-3-5-sonnet"}
+{"event_type": "theme_extraction", "timestamp": "2026-05-07T10:28:00.819623", "recognition_id": "rec_4", "theme_count": 0, "themes": [], "model_version": "claude-3-5-sonnet"}
+{"event_type": "theme_extraction", "timestamp": "2026-05-07T10:28:01.168581", "recognition_id": "rec_5", "theme_count": 0, "themes": [], "model_version": "claude-3-5-sonnet"}
+{"event_type": "guardrail_decision", "timestamp": "2026-05-07T10:28:31.698720", "recognition_id": "rec_5", "flag_type": "pii", "severity": "low", "action_taken": "redact", "redaction_applied": true}
+{"event_type": "guardrail_decision", "timestamp": "2026-05-07T10:28:31.699108", "recognition_id": "rec_5", "flag_type": "health", "severity": "medium", "action_taken": "redact", "redaction_applied": true}
+{"event_type": "guardrail_decision", "timestamp": "2026-05-07T10:31:23.125864", "recognition_id": "rec_5", "flag_type": "pii", "severity": "low", "action_taken": "redact", "redaction_applied": true}
+{"event_type": "guardrail_decision", "timestamp": "2026-05-07T10:31:23.126041", "recognition_id": "rec_5", "flag_type": "health", "severity": "medium", "action_taken": "redact", "redaction_applied": true}
+{"event_type": "recommendation_generated", "timestamp": "2026-05-07T10:31:25.034472", "person_id": "emp_8", "person_name": "Grace", "confidence_level": "medium", "safe_to_show": true, "reason": "Consistently recognized for Problem Solving"}
+{"event_type": "recommendation_generated", "timestamp": "2026-05-07T10:31:23.967438", "person_id": "emp_1", "person_name": "Jane", "confidence_level": "medium", "safe_to_show": true, "reason": "Consistently recognized for API Performance, Cross-team Collaboration"}
+{"event_type": "recommendation_generated", "timestamp": "2026-05-07T10:31:24.471822", "person_id": "emp_6", "person_name": "Tom", "confidence_level": "medium", "safe_to_show": true, "reason": "Consistently recognized for Support"}

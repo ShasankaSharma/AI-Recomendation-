@@ -1,0 +1,107 @@
+{
+  "timestamp": "2026-05-07T10:31:25.035266",
+  "company_id": "test_org",
+  "recommendation_count": 3,
+  "recommendations": [
+    {
+      "person_name": "Grace",
+      "person_id": "emp_8",
+      "confidence_level": "medium",
+      "reason": "Consistently recognized for Problem Solving",
+      "draft_message": "Thank you Grace for your excellent contributions!",
+      "explanation": "1 recognition(s) from 1 colleagues. Key theme: problem solving. Confidence: person 74.0%, reason 70.6%.",
+      "themes": [
+        {
+          "theme": "Problem Solving",
+          "confidence": 0.75,
+          "evidence": "shipped features despite challenges",
+          "category": "technical",
+          "mention_count": 1
+        }
+      ],
+      "internal_scores": {
+        "person_confidence": 0.74,
+        "reason_confidence": 0.706,
+        "overall_confidence": 0.7263999999999999
+      },
+      "safe_to_show": true,
+      "timestamp": "2026-05-07T10:31:25.034472",
+      "public_view": {
+        "person_name": "Grace",
+        "reason": "Consistently recognized for Problem Solving",
+        "draft_message": "Thank you Grace for your excellent contributions!",
+        "confidence_level": "medium",
+        "when": "2026-05-07T10:31:25.034472"
+      }
+    },
+    {
+      "person_name": "Jane",
+      "person_id": "emp_1",
+      "confidence_level": "medium",
+      "reason": "Consistently recognized for API Performance, Cross-team Collaboration",
+      "draft_message": "Thank you Jane for your excellent contributions!",
+      "explanation": "3 recognition(s) from 3 colleagues. Key theme: api performance. Confidence: person 80.4%, reason 49.3%.",
+      "themes": [
+        {
+          "theme": "API Performance",
+          "confidence": 0.95,
+          "evidence": "improved API latency by 40%",
+          "category": "technical",
+          "mention_count": 1
+        },
+        {
+          "theme": "Cross-team Collaboration",
+          "confidence": 0.92,
+          "evidence": "worked across frontend and backend",
+          "category": "soft_skills",
+          "mention_count": 1
+        }
+      ],
+      "internal_scores": {
+        "person_confidence": 0.804184653623203,
+        "reason_confidence": 0.4931797436280679,
+        "overall_confidence": 0.679782689625149
+      },
+      "safe_to_show": true,
+      "timestamp": "2026-05-07T10:31:23.967438",
+      "public_view": {
+        "person_name": "Jane",
+        "reason": "Consistently recognized for API Performance, Cross-team Collaboration",
+        "draft_message": "Thank you Jane for your excellent contributions!",
+        "confidence_level": "medium",
+        "when": "2026-05-07T10:31:23.967438"
+      }
+    },
+    {
+      "person_name": "Tom",
+      "person_id": "emp_6",
+      "confidence_level": "medium",
+      "reason": "Consistently recognized for Support",
+      "draft_message": "Thank you Tom for your excellent contributions!",
+      "explanation": "1 recognition(s) from 1 colleagues. Key theme: support. Confidence: person 62.7%, reason 45.1%.",
+      "themes": [
+        {
+          "theme": "Support",
+          "confidence": 0.6,
+          "evidence": "provided support",
+          "category": "soft_skills",
+          "mention_count": 1
+        }
+      ],
+      "internal_scores": {
+        "person_confidence": 0.6275,
+        "reason_confidence": 0.451,
+        "overall_confidence": 0.5569
+      },
+      "safe_to_show": true,
+      "timestamp": "2026-05-07T10:31:24.471822",
+      "public_view": {
+        "person_name": "Tom",
+        "reason": "Consistently recognized for Support",
+        "draft_message": "Thank you Tom for your excellent contributions!",
+        "confidence_level": "medium",
+        "when": "2026-05-07T10:31:24.471822"
+      }
+    }
+  ]
+}

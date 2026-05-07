@@ -1,0 +1,4 @@
+person_name,person_id,confidence_level,reason,top_theme,draft_message,person_confidence,reason_confidence
+Grace,emp_8,medium,Consistently recognized for Problem Solving,Problem Solving,Thank you Grace for your excellent contributions!,0.74,0.71
+Jane,emp_1,medium,"Consistently recognized for API Performance, Cross-team Collaboration",API Performance,Thank you Jane for your excellent contributions!,0.80,0.49
+Tom,emp_6,medium,Consistently recognized for Support,Support,Thank you Tom for your excellent contributions!,0.63,0.45
